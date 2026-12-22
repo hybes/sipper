@@ -334,5 +334,5 @@ rehearsal accepts only a local `_test` database. Existing previews stay running.
 
 Primary references: [self-hosting and token revocation](https://docs.livekit.io/transport/self-hosting/),
 [participant removal](https://docs.livekit.io/intro/basics/rooms-participants-tracks/participants/),
-[pinned signalling routes](https://github.com/livekit/livekit/blob/v1.9.12/pkg/service/rtcservice.go),
-[pinned configuration](https://github.com/livekit/livekit/blob/v1.9.12/config-sample.yaml).
+[pinned signalling routes](https://github.com/livekit/livekit/blob/v1.14.1/pkg/service/rtcservice.go),
+[pinned configuration](https://github.com/livekit/livekit/blob/v1.14.1/config-sample.yaml).

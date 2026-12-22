@@ -12,7 +12,7 @@ import uuid
 ROOT = Path(__file__).resolve().parents[2]
 APP = os.environ.get('SIPPER_REHEARSAL_APP_IMAGE', 'sipper-platform:local')
 WEBSITE = os.environ.get('SIPPER_REHEARSAL_WEBSITE_IMAGE', 'sipper-website:local')
-POSTGRES = 'postgres:17-alpine@sha256:b0f9560a2de083e2cc7382e75f808c7381a32852a7ec49117deedb300e552b24'
+POSTGRES = 'postgres:17-alpine@sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0'
 
 
 def docker(*args, data=None, required=True):
